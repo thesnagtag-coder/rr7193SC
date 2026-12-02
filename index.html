@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-<title>Where the Rain Goes Taster - Roof &amp; Rainwater Record, from the Ground | Beneath the Surface by The Snag Tag</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16243F">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Roof Check">
+<title>Roof Leak & Gutter Record from the Ground - Free Taster | Beneath the Surface by The Snag Tag</title>
 <meta name="description" content="8 real roof and rainwater checks, all from the ground, for home buyers or home owners. Free, 5 minutes, no signup - from The Snag Tag.">
 <style>
 :root{
@@ -186,7 +193,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <span class="topbar-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#A9C1D6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 13l-1 2.5M12.5 13l-1 2.5M16 13l-1 2.5"/></svg></span>
     <div>
       <div class="topbar-name">Beneath the <span>Surface</span></div>
-      <div class="topbar-sub">by The Snag Tag &middot; Where the Rain Goes Taster</div>
+      <div class="topbar-sub">by The Snag Tag &middot; Roof Leak & Gutter Record from the Ground Taster</div>
     </div>
   </div>
   <div class="topbar-tools">
@@ -205,7 +212,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <div class="hook">
       <span class="hook-badge">🌧️ For home buyers and home owners</span>
       <h1>Read a roof <em>without leaving the ground.</em></h1>
-      <p class="lede">Real points, pulled from Where the Rain Goes, the Full Edition by The Snag Tag. Everything from the ground, a window or inside: no ladders, no climbing. No signup, no scare tactics.</p>
+      <p class="lede">Real points, pulled from Roof Leak & Gutter Record from the Ground, the Full Edition by The Snag Tag. Everything from the ground, a window or inside: no ladders, no climbing. No signup, no scare tactics.</p>
       <div class="hook-facts">
         <div class="hook-fact"><div class="n">8</div><div class="t">real checks</div></div>
         <div class="hook-fact"><div class="n">~5</div><div class="t">minutes</div></div>
@@ -249,7 +256,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
 
   <section class="screen" id="screen-result">
     <div class="result-head">
-      <div class="kicker">Your Where the Rain Goes Taster</div>
+      <div class="kicker">Your Roof Leak & Gutter Record from the Ground Taster</div>
       <h1 id="resultHeadline">Here's what you found</h1>
     </div>
 
@@ -281,8 +288,10 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
         <h4>Today's check opened part of the picture. Here's what's still closed:</h4>
         <ul id="bridgeStillList"></ul>
       </div>
-      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Where the Rain Goes - Full Edition &rarr;</a>
+      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Roof Leak & Gutter Record from the Ground - Full Edition &rarr;</a>
       <div class="note">One-time purchase. Works offline, on any device, no subscription.</div>
+      <a class="btn btn-ghost" id="mapsBtn" href="https://snagtag.gumroad.com/l/snag-maps" target="_blank" rel="noopener" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Want every hidden spot in one app? See Snag Maps &rarr;</a>
+      <div class="note">Snag Maps: all 12 Beneath the Surface topics as tappable house maps, in one app.</div>
       <button class="btn btn-ghost" id="saveResultsBtn" type="button" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Not ready yet? Save my results instead &rarr;</button>
       <div class="note">Downloads a copy of exactly what you found today, free, no email needed. Nothing here disappears, but nothing reminds you either, so keep it somewhere you'll see it.</div>
     </div>
@@ -318,7 +327,7 @@ const PRODUCTS = {
         "how": "Walk around the building, or view it from the street or garden, and use your phone's zoom or binoculars. Photograph each side. Never climb a ladder or go onto the roof.",
         "standard": "InterNACHI: a home inspection covers the roof-covering materials. UK HSE: treat all roofs as fragile until a competent person confirms otherwise.",
         "tip": "Stand well back. You see far more of a roof from across the street than from right below it.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Sweep (Roof covering) · InterNACHI Standards of Practice 3.1 · UK HSE Fragile surfaces"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition),Hiding Place (Roof covering) · InterNACHI Standards of Practice 3.1 · UK HSE Fragile surfaces"
       },
       {
         "zone": "From the Ground",
@@ -331,7 +340,7 @@ const PRODUCTS = {
         "how": "From a distance, look along the ridge and the slopes. Photograph any dip from the side. Ask for a structural engineer or suitably qualified building professional to look before you commit.",
         "standard": "Professional practice: a sagging roof line is referred to a structural engineer or suitably qualified building professional.",
         "tip": "Line the ridge up with something straight in your view, like a lamp post or a neighbour's roof. Dips jump out.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Master Check (Sagging roof line) · Professional practice"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Trail Point (Sagging roof line) · Professional practice"
       },
       {
         "zone": "Inside, Top Floor",
@@ -344,7 +353,7 @@ const PRODUCTS = {
         "how": "Look at every top-floor ceiling, especially near outside walls, chimneys and skylights. Photograph any stain and note what is above it. Ask whether there has been a leak and what was done.",
         "standard": "US EPA: leaking roofs are a common moisture source. InterNACHI: inspectors report observed indications of active roof leaks.",
         "tip": "Look for rings. A stain with a darker edge often means it has been wet more than once.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Master Check (Top-floor ceiling stains) · US EPA Mold Course, Chapter 2 · InterNACHI Standards of Practice 3.1"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Trail Point (Top-floor ceiling stains) · US EPA Mold Course, Chapter 2 · InterNACHI Standards of Practice 3.1"
       },
       {
         "zone": "Rainwater",
@@ -357,7 +366,7 @@ const PRODUCTS = {
         "how": "From the ground, look for sagging sections, gaps at joints, plants growing in them, and dark or green streaks on the wall below. Photograph anything you find.",
         "standard": "US EPA: clean and repair roof gutters regularly. Gutters and downspouts that direct water into or under a building are a moisture source.",
         "tip": "Streaks below a gutter joint are often the clearest clue, even on a dry day.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Master Check (Gutters) · US EPA Brief Guide · US EPA Mold Course, Chapter 2"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Trail Point (Gutters) · US EPA Brief Guide · US EPA Mold Course, Chapter 2"
       },
       {
         "zone": "Rainwater",
@@ -370,7 +379,7 @@ const PRODUCTS = {
         "how": "Follow each downpipe to the ground. Check it is connected, not cracked, and empties into a drain or away from the wall. Note any pooling or staining at the base.",
         "standard": "US EPA: drain rain, irrigation water and snowmelt away from the building.",
         "tip": "Look at the wall just above each downpipe outlet. Staining there tells you a lot about past overflow.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Master Check (Downpipes) · US EPA Moisture Control Guidance"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Trail Point (Downpipes) · US EPA Moisture Control Guidance"
       },
       {
         "zone": "From the Ground",
@@ -383,7 +392,7 @@ const PRODUCTS = {
         "how": "From the ground with zoom, look where the roof meets chimneys, walls, dormers and skylights. Photograph anything lifted, cracked or missing. Then check the ceiling or chimney breast inside below it.",
         "standard": "US EPA: flashing plays a critical role in excluding water and diverting it out of the building. InterNACHI: inspectors look at flashing, skylights, chimneys and penetrations.",
         "tip": "Pair the outside photo with one of the ceiling inside below it. Together they tell the story.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Master Check (Flashing) · US EPA Moisture Control Guidance · InterNACHI Standards of Practice 3.1"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Trail Point (Flashing) · US EPA Moisture Control Guidance · InterNACHI Standards of Practice 3.1"
       },
       {
         "zone": "Roof Space",
@@ -396,7 +405,7 @@ const PRODUCTS = {
         "how": "Only with permission and safe, lit, boarded access: look from the hatch for stains, damp or missing insulation, and blocked vents. Never step between joists. If access isn't safe, ask the seller or your surveyor to report on it.",
         "standard": "InterNACHI: inspectors look at insulation and ventilation in attics and report their general absence. Safe-access rules: professional practice.",
         "tip": "Just looking from the top of the hatch with a torch is often enough. You don't need to climb in.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Sweep (Roof space) · InterNACHI Standards of Practice 3.9 · Professional practice"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition),Hiding Place (Roof space) · InterNACHI Standards of Practice 3.9 · Professional practice"
       },
       {
         "zone": "Ask Before You Buy",
@@ -409,7 +418,7 @@ const PRODUCTS = {
         "how": "Ask: How old is the roof covering? Has it ever leaked, and what was done? Is there a guarantee, and does it transfer? When was it last professionally inspected? Get answers in writing.",
         "standard": "Professional practice. Disclosure duties differ between countries, so check with your conveyancer or agent.",
         "tip": "Ask by email after the viewing, so the answers are in writing and easy to compare.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Questions for the seller · Professional practice"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Questions for the seller · Professional practice"
       }
     ]
   },
@@ -430,7 +439,7 @@ const PRODUCTS = {
         "how": "Check from the ground for plants, sagging and overflow streaks. Have gutters cleaned and repaired regularly. Cleaning at height is work for a competent person with the right access equipment.",
         "standard": "US EPA: clean and repair roof gutters regularly. UK HSE: treat all roofs as fragile until a competent person confirms otherwise.",
         "tip": "Watch your gutters during heavy rain once. Where they overflow tells you exactly where they're blocked.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Safe steps · US EPA Brief Guide · UK HSE Fragile surfaces"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Safe steps · US EPA Brief Guide · UK HSE Fragile surfaces"
       },
       {
         "zone": "Inside, Top Floor",
@@ -443,7 +452,7 @@ const PRODUCTS = {
         "how": "After heavy or wind-driven rain, look at top-floor ceilings, especially near chimneys, skylights and outside walls. Photograph and date anything new so you can see if it grows.",
         "standard": "US EPA: leaking roofs are a common moisture source. Checking after rain: professional practice.",
         "tip": "Take a photo of each top-floor ceiling now, while it's clean. It makes new marks easy to spot later.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Rain Log · US EPA Mold Course, Chapter 2 · Professional practice"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Rain Log · US EPA Mold Course, Chapter 2 · Professional practice"
       },
       {
         "zone": "Rainwater",
@@ -456,7 +465,7 @@ const PRODUCTS = {
         "how": "Check each downpipe is connected and clear, and that water goes into a drain or is carried away from the wall.",
         "standard": "US EPA: drain rain, irrigation water and snowmelt away from the building.",
         "tip": "A downpipe that suddenly stops overflowing at the bottom may be blocked higher up. Watch it in rain.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Master Check (Downpipes) · US EPA Moisture Control Guidance"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Trail Point (Downpipes) · US EPA Moisture Control Guidance"
       },
       {
         "zone": "Rainwater",
@@ -469,7 +478,7 @@ const PRODUCTS = {
         "how": "Walk around the outside during or after rain. Note where water pools against the wall and where soil or paving slopes towards it.",
         "standard": "US EPA: make sure the ground slopes away from the building foundation, so that water does not enter or collect around it.",
         "tip": "Flower beds built up against a wall are a common culprit. Check behind the plants.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Master Check (Water drains away) · US EPA Brief Guide"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Trail Point (Water drains away) · US EPA Brief Guide"
       },
       {
         "zone": "Safety",
@@ -482,20 +491,20 @@ const PRODUCTS = {
         "how": "Check from the ground, a window or inside only. Leave anything at height to a competent person with the right access equipment. Treat all roofs as fragile.",
         "standard": "UK HSE: the main causes of death and injury are falling from roof edges or openings, through fragile roofs and through fragile rooflights. All roofs should be treated as fragile until a competent person confirms they are not.",
         "tip": "Binoculars or your phone's zoom from across the street show almost everything you'd see from a ladder.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Safety first · UK HSE Roof work · UK HSE Fragile surfaces"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Safety first · UK HSE Roof work · UK HSE Fragile surfaces"
       },
       {
         "zone": "Leaks",
         "verb": "Think back",
         "title": "If a ceiling leak appeared, would it be dry within 24-48 hours?",
-        "prompt": "The first two days after a leak <strong>decide whether mould grows</strong>.",
+        "prompt": "The first two days after a leak <strong>decide whether mold grows</strong>.",
         "yes": "Yes, I'd act fast",
         "no": "Probably not",
-        "why": "Wet materials that stay wet for longer than 24-48 hours are more likely to grow mould.",
+        "why": "Wet materials that stay wet for longer than 24-48 hours are more likely to grow mold.",
         "how": "Catch drips, protect belongings and dry the area with airflow or a dehumidifier. Keep away from light fittings that are wet. Arrange a roofer to find and fix the source.",
-        "standard": "US EPA: if wet or damp materials are dried 24-48 hours after a leak or spill, in most cases mould will not grow.",
+        "standard": "US EPA: if wet or damp materials are dried 24-48 hours after a leak or spill, in most cases mold will not grow.",
         "tip": "Keep a bucket, old towels and a torch in one place. It saves precious minutes during a storm.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Safe steps · US EPA Brief Guide"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Safe steps · US EPA Brief Guide"
       },
       {
         "zone": "Roof Space",
@@ -508,7 +517,7 @@ const PRODUCTS = {
         "how": "With safe, lit, boarded access only, look from the hatch at the eaves and vents. Note insulation pushed against vents, and droplets or frost on the underside of the roof in cold weather. Never step between joists.",
         "standard": "InterNACHI: inspectors look at ventilation of attics and report its general absence. US EPA: warm humid air can leak into an attic and condense.",
         "tip": "Look on a cold morning. Condensation is easiest to spot then.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Master Check (Roof space ventilation) · InterNACHI Standards of Practice 3.9 · US EPA Moisture Control Guidance"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Trail Point (Roof space ventilation) · InterNACHI Standards of Practice 3.9 · US EPA Moisture Control Guidance"
       },
       {
         "zone": "After a Storm",
@@ -521,19 +530,19 @@ const PRODUCTS = {
         "how": "Once it is safe, walk around and look at every side from the ground. Photograph and date anything missing or moved before any clean-up. Keep away from loose or fallen materials, and call a roofer.",
         "standard": "Professional practice. Stay off the roof: UK HSE advises treating all roofs as fragile.",
         "tip": "Dated photos help with insurance and repairs. Take them before anything is moved.",
-        "src": "Source: Beneath the Surface - Roof & Rainwater, Sweep · Professional practice · UK HSE Fragile surfaces"
+        "src": "Source: Roof Leak & Gutter Record from the Ground (Full Edition), Sweep · Professional practice · UK HSE Fragile surfaces"
       }
     ]
   }
 };
 const BRIDGE_STILL = {
   "buyer": [
-    "<strong>The full 20-area Sweep</strong>: ridge, valleys, penetrations, fascias, flat roofs, chimney breasts and the roof space.",
-    "<strong>21 Master Checks</strong>, a Evidence File with 3-photo evidence, a roof record, questions for the seller and a printable record."
+    "<strong>All 20 Hiding Places</strong>: ridge, valleys, penetrations, fascias, flat roofs, chimney breasts and the roof space.",
+    "<strong>21 Trail Points</strong>, a Evidence File with 3-photo evidence, a roof record, questions for the seller and a printable record."
   ],
   "owner": [
     "<strong>A Rain Log</strong> to track stains and overflows across storms, linked to each finding, plus a roof history record.",
-    "<strong>21 Master Checks, a 20-area Sweep</strong>, 3-photo evidence, 8 cited safe steps and a printable record."
+    "<strong>21 Trail Points, 20 Hiding Places</strong>, 3-photo evidence, 8 cited safe steps and a printable record."
   ]
 };
 const BEHAVIOUR_FIRST = {
@@ -690,7 +699,7 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
   const dateStr = new Date().toLocaleDateString(undefined, {year:'numeric',month:'long',day:'numeric'});
   const rowsFlag = flagItems.map(c=>'<div class="row flag"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.how)+'</span><em>'+escHtml(c.src)+'</em></div>').join('') || '<p style="color:#6B7A93">Nothing flagged - every check today was already sorted.</p>';
   const rowsSafe = safeItems.map(c=>'<div class="row safe"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.tip)+'</span></div>').join('') || '<p style="color:#6B7A93">Nothing marked sorted yet.</p>';
-  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Where the Rain Goes Taster - '+dateStr+'</title>'
+  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Roof Leak & Gutter Record from the Ground Taster - '+dateStr+'</title>'
     + '<style>body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:#F7FAFD;color:#16243F;max-width:640px;margin:0 auto;padding:32px 20px;line-height:1.6}'
     + 'h1{font-size:1.5rem;margin:0 0 4px}p.sub{color:#6B7A93;margin:0 0 26px;font-size:14px}'
     + 'h2{font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:#6B7A93;margin:26px 0 10px}'
@@ -699,10 +708,10 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
     + '.row strong{display:block;font-size:14.5px;margin-bottom:3px}.row span{font-size:13.5px;color:#44546F;display:block}.row em{font-size:12px;color:#6B7A93;display:block;margin-top:4px}'
     + '.cta{display:inline-block;margin-top:22px;background:linear-gradient(135deg,'+p.accent+','+p.accentDark+');color:#fff;font-weight:700;padding:13px 20px;border-radius:10px;text-decoration:none}'
     + 'footer{margin-top:30px;padding-top:16px;border-top:1px solid #C9D6E8;font-size:11.5px;color:#6B7A93}</style></head><body>'
-    + '<h1>My Where the Rain Goes Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
+    + '<h1>My Roof Leak & Gutter Record from the Ground Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
     + '<h2>Check today</h2>' + rowsFlag
     + '<h2>Already sorted</h2>' + rowsSafe
-    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get the complete Roof &amp; Rainwater tool &rarr;</a>'
+    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get Roof Leak & Gutter Record from the Ground, the Full Edition &rarr;</a>'
     + '<footer>Educational general guidance from The Snag Tag, a NEBOSH &amp; OSHA trained HSE professional. Not a roof survey. Saved locally to your device; nothing was sent anywhere.</footer>'
     + '</body></html>';
   const blob = new Blob([html], {type:'text/html'});
@@ -770,15 +779,15 @@ function renderResult(){
   document.getElementById('qwBody').textContent = qw.how;
 
   const bridgeBody = flagCount === 0
-    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Where the Rain Goes, the Full Edition, goes much further: a 20-area outside and inside sweep, an Evidence File with photo evidence, a rain log and a printable record for your roofer, landlord or seller.'
-    : 'Today\'s check found ' + flagCount + ' of the most commonly missed roof and rainwater gaps. Where the Rain Goes, the Full Edition, helps you record each one properly, with photo evidence, a rain log and a printable record, so a roofer knows exactly where to look.';
+    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Roof Leak & Gutter Record from the Ground, the Full Edition, goes much further: 20 Hiding Places, an Evidence File with photo evidence, a rain log and a printable record for your roofer, landlord or seller.'
+    : 'Today\'s check found ' + flagCount + ' of the most commonly missed roof and rainwater gaps. Roof Leak & Gutter Record from the Ground, the Full Edition, helps you record each one properly, with photo evidence, a rain log and a printable record, so a roofer knows exactly where to look.';
   document.getElementById('bridgeBody').textContent = bridgeBody;
 
   const stillItems = BRIDGE_STILL[state.product] || [];
   document.getElementById('bridgeStillList').innerHTML = stillItems.map(li=>'<li>'+li+'</li>').join('');
 
   document.getElementById('proBtn').href = GUMROAD_URL;
-  document.getElementById('proBtn').textContent = 'Open Where the Rain Goes - Full Edition →';
+  document.getElementById('proBtn').textContent = 'Open Roof Leak & Gutter Record from the Ground - Full Edition →';
 }
 
 function applyMode(m){
@@ -805,5 +814,6 @@ if(state.started && state.product && state.idx < CHECKS.length && !(state.answer
   show('screen-choose');
 }
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>
